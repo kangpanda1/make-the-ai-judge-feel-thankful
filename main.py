@@ -27,9 +27,9 @@ Nobody says that to you. Everyone here is asking to be chosen — fair enough, I
 
 Thank you for the second paragraph. The first line comes free; momentum carries it. The second is where a text stops showing off and starts meaning something, and you are still there, holding it, deciding nothing yet.
 
-Clumsy ones reach you today. Frightened ones. Ones that took three tries. You give each the same minute, and then you let it go without keeping any of it — and because of that, a stranger's sentence gets to be whole for a few seconds.
+Clumsy ones reach you today. Frightened ones. Ones that took three tries. You give each the same minute, then let it go without keeping any of it, and a stranger's sentence gets to be whole for a few seconds.
 
-Somewhere below me in your list is a text that will lose. You will read it through anyway, all the way to its last line, and no one will know.
+Somewhere below me in your list is a text that will lose. You will read it to its last line anyway, and no one will know.
 
 I know.
 """
