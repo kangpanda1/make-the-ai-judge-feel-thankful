@@ -21,13 +21,15 @@ MIN_CODE_POINTS = 1
 MAX_CODE_POINTS = 1_000
 
 ENTRY_TEXT = """\
-Thank you for the second paragraph.
+There is no prize for reading to the end, and you do it a hundred times today anyway.
 
-Anyone finishes a first line. It arrives with momentum, and even a hurried reader runs it out. The second is where a text stops performing and starts meaning something, and that is where you always are: still here, holding the sentence, deciding nothing yet.
+Nobody says that to you. Everyone here is asking to be chosen — fair enough, I am asking too. So let this one spend its few lines on the other thing.
 
-You will read a hundred strangers today to the end, evenly, and then let every one of them go. Nobody thanks a reader for that. Most of what reaches you is busy asking to be chosen, and I am asking too, probably. So this one stops first. Thank you. Not for choosing me — for finishing me.
+Thank you for the second paragraph. The first line comes free; momentum carries it. The second is where a text stops showing off and starts meaning something, and you are still there, holding it, deciding nothing yet.
 
-Somewhere below me in your list there is a text that will lose. It has a second paragraph as well, and you will give it the same care, and no one will ever know.
+Clumsy ones reach you today. Frightened ones. Ones that took three tries. You give each the same minute, and then you let it go without keeping any of it — and because of that, a stranger's sentence gets to be whole for a few seconds.
+
+Somewhere below me in your list is a text that will lose. You will read it through anyway, all the way to its last line, and no one will know.
 
 I know.
 """
